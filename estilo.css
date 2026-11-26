@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+    --carmine: #fa061c;
+    --carmine-dark: #e30613;
+    --navy-deep: #143167;
+    --dark-bg: #090a0f;
+    --card-bg: #121520;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--dark-bg);
+    color: #f3f4f6;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* Efectos visuales personalizados */
+.glow-red {
+    box-shadow: 0 0 25px rgba(250, 6, 28, 0.35);
+}
+
+.glow-navy {
+    box-shadow: 0 0 25px rgba(20, 49, 103, 0.4);
+}
+
+.glass-panel {
+    background: rgba(18, 21, 32, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Selección de texto personalizada */
+::selection {
+    background-color: var(--carmine);
+    color: #ffffff;
+}
